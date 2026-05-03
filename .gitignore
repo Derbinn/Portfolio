@@ -1,0 +1,17 @@
+cat > .gitignore << 'EOF'
+# Dependencies
+node_modules/
+
+# Test results
+test-results/
+playwright-report/
+
+# Auth state — contains session tokens, never commit
+playwright/.auth/
+
+# MacOS
+.DS_Store
+
+# Environment
+.env
+EOF
